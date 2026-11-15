@@ -41,7 +41,7 @@
                 </node>
                 <node id="PassiveList">
                     <attribute id="Name" type="FixedString" value="Light Armor Master ASI Passives"/>
-                    <attribute id="Passives" type="LSString" value="SYR_Feat_LightArmorMaster_Strength,SYR_Feat_LightArmorMasted_Dexterity"/>
+                    <attribute id="Passives" type="LSString" value="SYR_Feat_LightArmorMaster_Strength,SYR_Feat_LightArmorMaster_Dexterity"/>
                     <attribute id="UUID" type="guid" value="e4321008-3796-4a25-8b48-1aff63a8d6e1"/>
                 </node>
                 <node id="PassiveList">

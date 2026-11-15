@@ -1,49 +1,43 @@
 // ==================================== Actor ====================================
 
-//new entry "Actor"
-//type "PassiveData"
-// Actor
-//data "DisplayName" "h76bce77ag0b0cg4dd9gba94gee9f60adf26c;2"
-// You have become a true thespian. Your Charisma increases by [1], to a maximum of [2]. Your Proficiency Bonus is doubled for Deception and Performance Checks.
-//data "Description" "hda771f3fg22ebg4abbgb98bg29d12cac62c0;3"
-//data "DescriptionParams" "1;20"
-//data "Icon" "Action_Perform_Voice"
-//data "Properties" "Highlighted"
-//data "Boosts" "ProficiencyBonus(Skill,Deception);ExpertiseBonus(Deception);ProficiencyBonus(Skill,Performance);ExpertiseBonus(Performance);Ability(Charisma, 1)"
-
 new entry "Actor"
 type "PassiveData"
 using "Actor"
-// You have become a true thespian. Your Charisma increases by [1]. Your Proficiency Bonus is doubled for Deception and Performance Checks.
+// // Actor
+// data "DisplayName" "h76bce77ag0b0cg4dd9gba94gee9f60adf26c;2"
+// // You have become a true thespian. Your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by [1], to a maximum of [2]. Your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; is doubled for Deception and Performance &lt;LSTag Tooltip="AbilityCheck"&gt;Checks&lt;/LSTag&gt;.
+// data "Description" "hda771f3fg22ebg4abbgb98bg29d12cac62c0;3"
+// // You have become a true thespian. Your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; increases by [1]. Your &lt;LSTag Tooltip="ProficiencyBonus"&gt;Proficiency Bonus&lt;/LSTag&gt; is doubled for Deception and Performance &lt;LSTag Tooltip="AbilityCheck"&gt;Checks&lt;/LSTag&gt;.
 data "Description" "hc318080ag30dfg48beg8202g73d183fcaa0f;1"
+// data "DescriptionParams" "1;20"
 data "DescriptionParams" "1"
+// data "Icon" "Action_Perform_Voice"
+// data "Properties" "Highlighted"
+// data "Boosts" "ProficiencyBonus(Skill,Deception);ExpertiseBonus(Deception);ProficiencyBonus(Skill,Performance);ExpertiseBonus(Performance);Ability(Charisma, 1)"
 data "Boosts" "ProficiencyBonus(Skill,Deception);ExpertiseBonus(Deception);ProficiencyBonus(Skill,Performance);ExpertiseBonus(Performance);Ability(Charisma, 1)"
 
 // ==================================== Athlete ====================================
 
-//new entry "Athlete_StandUp"
-//type "PassiveData"
-// Athlete: Standing Up
-//data "DisplayName" "h77609175g99f7g4e74g9911g20c6033d4b7d;2"
-// When you are Prone, standing up uses only [1] of your movement speed.
-//data "Description" "h4b8451c4g75dbg48adgb3a2g10cfe99f8585;4"
-//data "DescriptionParams" "Distance(1.5)"
-//data "Icon" "PassiveFeature_Athlete_StandUp"
-//data "PriorityOrder" "1"
-//data "Properties" "Highlighted"
-//data "Boosts" "JumpMaxDistanceMultiplier(1.5)"
-
 new entry "Athlete_StandUp"
 type "PassiveData"
 using "Athlete_StandUp"
-// When you are Prone standing up uses only [1] of your movement speed. Your Jump distance is increased by 50%.
+// // Athlete: Standing Up
+// data "DisplayName" "h77609175g99f7g4e74g9911g20c6033d4b7d;2"
+// // When you are &lt;LSTag Type="Status" Tooltip="PRONE"&gt;Prone&lt;/LSTag&gt;, standing up uses only [1] of your &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;.
+// data "Description" "h4b8451c4g75dbg48adgb3a2g10cfe99f8585;4"
+// // When you are &lt;LSTag Type="Status" Tooltip="PRONE"&gt;Prone&lt;/LSTag&gt;, standing up uses only [1] of your &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;. Your &lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;Jump&lt;/LSTag&gt; distance is increased by 50%.
 data "Description" "he971c481g02e1g4fcag8221g934b55cf94be;1"
+// data "DescriptionParams" "Distance(1.5)"
+// data "Icon" "PassiveFeature_Athlete_StandUp"
+// data "PriorityOrder" "1"
+// data "Properties" "Highlighted"
+// data "Boosts" "JumpMaxDistanceMultiplier(1.5)"
 
 new entry "Athlete_StandUp_Strength"
 type "PassiveData"
-// Athlete: Strength
+// // Athlete: Strength
 data "DisplayName" "hb4fa3f4eg6569g4ee3g83aag1950b06c40f3;1"
-// Your Strength is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "hf51dd462gb417g4b3bg9abegb841dfb988a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -52,9 +46,9 @@ data "Boosts" "Ability(Strength, 1)"
 
 new entry "Athlete_StandUp_Dexterity"
 type "PassiveData"
-// Athlete: Dexterity
+// // Athlete: Dexterity
 data "DisplayName" "h6d5d9846g2fafg4d64ga086gad1d2b694103;1"
-// Your Dexterity is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h1c4db49egc213g4be2g843dga5c4a9b3389c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -63,81 +57,72 @@ data "Boosts" "Ability(Dexterity, 1)"
 
 // ==================================== Durable ====================================
 
-//new entry "Durable"
-//type "PassiveData"
-// Durable
-//data "DisplayName" "h52ed0302g36beg4fb2g917fgc1f62992fbd0;2"
-// You regain full hit points when you Short Rest. Your Constitution score is increased by 1, to a maximum of 20.
-//data "Description" "h71165ff5g7a9bg4779g8c39g4897776fe026;4"
-//data "Icon" "PassiveFeature_Durable"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Constitution,1,20)"
-
 new entry "Durable"
 type "PassiveData"
 using "Durable"
-// You regain full hit points when you take a Short Rest. Your Constitution is increased by [1].
+// // Durable
+// data "DisplayName" "h52ed0302g36beg4fb2g917fgc1f62992fbd0;2"
+// // You regain full &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; when you &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;. Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; score is increased by 1, to a maximum of 20.
+// data "Description" "h71165ff5g7a9bg4779g8c39g4897776fe026;4"
+// // You regain full &lt;LSTag Tooltip="HitPoints"&gt;hit points&lt;/LSTag&gt; when you take a &lt;LSTag Tooltip="ShortRest"&gt;Short Rest&lt;/LSTag&gt;. Your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; is increased by [1].
 data "Description" "hc61ac7a2ga9dbg4d97g93e6g908c937d6f2d;1"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Durable"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Constitution,1,20)"
 data "Boosts" "Ability(Constitution,1)"
 
 // ==================================== Heavily Armoured ====================================
 
-//new entry "HeavilyArmored"
-//type "PassiveData"
-// Heavily Armoured
-//data "DisplayName" "h68b0e75cg762eg4aa7g8481gf7539227fa68;2"
-// You have Armour Proficiency with Heavy Armour and your Strength increases by 1, to a maximum of 20.
-//data "Description" "h3e3fb217gd9ddg4971ga26dg8eb980341ebd;3"
-//data "Icon" "PassiveFeature_HeavilyArmored"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Strength, 1, 20);Proficiency(HeavyArmor)"
-
 new entry "HeavilyArmored"
 type "PassiveData"
 using "HeavilyArmored"
-// You have Armour Proficiency with Heavy Armour and your Strength is increased by [1].
+// // Heavily Armoured
+// data "DisplayName" "h68b0e75cg762eg4aa7g8481gf7539227fa68;2"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Heavy Armour and your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; increases by 1, to a maximum of 20.
+// data "Description" "h3e3fb217gd9ddg4971ga26dg8eb980341ebd;3"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Heavy Armour and your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; is increased by [1].
 data "Description" "h07e53b1fgf318g4509gab84gc41b9a1816d0;1"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_HeavilyArmored"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Strength, 1, 20);Proficiency(HeavyArmor)"
 data "Boosts" "Ability(Strength, 1);Proficiency(HeavyArmor)"
 
-// ==================================== Heavily Armour Master ====================================
-
-//new entry "HeavyArmorMaster"
-//type "PassiveData"
-// Heavy Armour Master
-//data "DisplayName" "h3a9599eegc835g485egb629g31eeadfee623;1"
-// Increase your Strength score by [1] (up to a maximum of [2]), and reduce incoming damage from non-magical attacks by [3].
-//data "Description" "h062e72a8gb2bdg4575g9071g11acf604a776;4"
-//data "DescriptionParams" "1;20;3"
-//data "Icon" "PassiveFeature_HeavyArmorMaster"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Strength, 1, 20); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Slashing, Flat, 3); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Bludgeoning, Flat, 3); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Piercing, Flat, 3)"
+// ==================================== Heavy Armour Master ====================================
 
 new entry "HeavyArmorMaster"
 type "PassiveData"
 using "HeavyArmorMaster"
-// Your Strength is increased by [1]. Incoming damage from non-magical attacks is reduced by [3] while you're wearing heavy armour.
+// // Heavy Armour Master
+// data "DisplayName" "h3a9599eegc835g485egb629g31eeadfee623;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; score by [1] (up to a maximum of [2]), and reduce incoming damage from non-magical attacks by [3].
+// data "Description" "h062e72a8gb2bdg4575g9071g11acf604a776;4"
+// // Your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; is increased by [1]. Incoming damage from non-magical attacks is reduced by [3] while you're wearing heavy armour.
 data "Description" "h0af8660cg2aecg4aeegb00dgc5fbb27084f8;1"
+// data "DescriptionParams" "1;20;3"
+// data "Icon" "PassiveFeature_HeavyArmorMaster"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Strength, 1, 20); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Slashing, Flat, 3); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Bludgeoning, Flat, 3); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Piercing, Flat, 3)"
 data "Boosts" "Ability(Strength, 1); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Slashing, Flat, 3); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Bludgeoning, Flat, 3); IF(HasHeavyArmor() and not HasDamageEffectFlag(DamageFlags.Magical)):DamageReduction(Piercing, Flat, 3)"
 
 // ==================================== Lightly Armoured ====================================
 
-//new entry "LightlyArmored"
-//type "PassiveData"
-// Lightly Armoured
-//data "DisplayName" "h866b6355g682cg4415g8048gd8097dde30a6;2"
-// You have Armour Proficiency with Light Armour.
-//data "Description" "h93762a30g66b3g4832gbf74ga7ba9930ea8c;3"
-//data "Icon" "PassiveFeature_LightlyArmored"
-//data "Properties" "Highlighted"
-//data "Boosts" "Proficiency(LightArmor)"
+// new entry "LightlyArmored"
+// type "PassiveData"
+// // Lightly Armoured
+// data "DisplayName" "h866b6355g682cg4415g8048gd8097dde30a6;2"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Light Armour.
+// data "Description" "h93762a30g66b3g4832gbf74ga7ba9930ea8c;3"
+// data "Icon" "PassiveFeature_LightlyArmored"
+// data "Properties" "Highlighted"
+// data "Boosts" "Proficiency(LightArmor)"
 
 new entry "LightlyArmored_Strength"
 type "PassiveData"
-// Lightly Armoured: Strength
+// // Lightly Armoured: Strength
 data "DisplayName" "hc961c61eged64g4cdegac78gead899f4c561;1"
-// Your Strength is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "hf51dd462gb417g4b3bg9abegb841dfb988a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -146,9 +131,9 @@ data "Boosts" "Ability(Strength, 1)"
 
 new entry "LightlyArmored_Dexterity"
 type "PassiveData"
-// Lightly Armoured: Dexterity
+// // Lightly Armoured: Dexterity
 data "DisplayName" "hd4931d2fgadcbg47edga3e7ga9ebde78159f;1"
-// Your Dexterity is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h1c4db49egc213g4be2g843dga5c4a9b3389c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -157,21 +142,21 @@ data "Boosts" "Ability(Dexterity, 1)"
 
 // ==================================== Moderately Armoured ====================================
 
-//new entry "ModeratelyArmored"
-//type "PassiveData"
-// Moderately Armoured
-//data "DisplayName" "hc7ec371fg6a1cg4468g920ag28f3059635f3;2"
-// You have Armour Proficiency with Medium Armour and shields.
-//data "Description" "h20014732g0400g4e54ga7c4g76fc99c787db;3"
-//data "Icon" "PassiveFeature_ModeratelyArmored"
-//data "Properties" "Highlighted"
-//data "Boosts" "Proficiency(MediumArmor);Proficiency(Shields)"
+// new entry "ModeratelyArmored"
+// type "PassiveData"
+// // Moderately Armoured
+// data "DisplayName" "hc7ec371fg6a1cg4468g920ag28f3059635f3;2"
+// // You have &lt;LSTag Tooltip="ArmourProficiency"&gt;Armour Proficiency&lt;/LSTag&gt; with Medium Armour and shields.
+// data "Description" "h20014732g0400g4e54ga7c4g76fc99c787db;3"
+// data "Icon" "PassiveFeature_ModeratelyArmored"
+// data "Properties" "Highlighted"
+// data "Boosts" "Proficiency(MediumArmor);Proficiency(Shields)"
 
 new entry "ModeratelyArmored_Strength"
 type "PassiveData"
-// Moderately Armoured: Strength
+// // Moderately Armoured: Strength
 data "DisplayName" "hc04ddde6gcf4bg499dga9a5gd7fe6f713135;1"
-// Your Strength is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "hf51dd462gb417g4b3bg9abegb841dfb988a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -180,9 +165,9 @@ data "Boosts" "Ability(Strength, 1)"
 
 new entry "ModeratelyArmored_Dexterity"
 type "PassiveData"
-// Moderately Armoured: Dexterity
+// // Moderately Armoured: Dexterity
 data "DisplayName" "he3f16e43g6666g44eeg89e8ge2790e9930ad;1"
-// Your Dexterity is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h1c4db49egc213g4be2g843dga5c4a9b3389c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -191,55 +176,45 @@ data "Boosts" "Ability(Dexterity, 1)"
 
 // ==================================== Performer ====================================
 
-//new entry "Performer"
-//type "PassiveData"
-// Performer
-//data "DisplayName" "h825e990bg5973g4c90g885eg689e928e2d92;2"
-// You know how to play musical instruments.
-//data "Description" "h3e5b9db9g8cc9g4cd3g98f1gdaaeb98ca036;1"
-//data "Properties" "IsHidden"
-//data "Boosts" "Proficiency(MusicalInstrument)"
-
 new entry "Performer"
 type "PassiveData"
 using "Performer"
+// // Performer
+// data "DisplayName" "h825e990bg5973g4c90g885eg689e928e2d92;2"
+// // You know how to play musical instruments.
+// data "Description" "h3e5b9db9g8cc9g4cd3g98f1gdaaeb98ca036;1"
+// data "Properties" "IsHidden"
+// data "Boosts" "Proficiency(MusicalInstrument)"
 data "Boosts" "Ability(Charisma, 1);Proficiency(MusicalInstrument)"
 
 // ==================================== Tavern Brawler ====================================
 
-//new entry "TavernBrawler"
-//type "PassiveData"
-// Tavern Brawler
-//data "DisplayName" "hcf652a63g4177g4d3fg9233g7258998f8d75;2"
-// When you make an unarmed attack, use an improvised weapon, or throw something, your Strength Modifier is added twice to the damage and Attack Rolls.
-//data "Description" "he0a1651bgd70eg4847g8a5eg9b219d1751a1;1"
-//data "Icon" "PassiveFeature_TavernBrawler"
-//data "Properties" "Highlighted"
-//data "Boosts" " IF(IsMeleeUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(StrengthModifier);IF(IsRangedUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(HasStatus('SG_Polymorph_BeastShape',context.Source) and not (Tagged('MYRMIDON_AIR',context.Source) or Tagged('MYRMIDON_FIRE',context.Source) or Tagged('MYRMIDON_WATER',context.Source))):DamageBonus(StrengthModifier)"
-//data "StatsFunctorContext" "OnAttack"
-//data "Conditions" "(IsRangedUnarmedAttack() or SpellId('Throw_ImprovisedWeapon') or SpellId('Throw_ImprovisedWeaponBerserker')) and HasDamageEffectFlag(DamageFlags.Hit)"
-//data "StatsFunctors" "DealDamage(StrengthModifier);"
-
-//new entry "TavernBrawler"
-//type "PassiveData"
-//using "TavernBrawler"
-//data "Boosts" " IF(IsMeleeUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(StrengthModifier);IF(IsRangedUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsRangedUnarmedAttack()):DamageBonus(StrengthModifier)"
-//data "StatsFunctorContext" ""
-//data "Conditions" ""
-//data "StatsFunctors" ""
-
 new entry "TavernBrawler"
 type "PassiveData"
 using "TavernBrawler"
-// When you make an unarmed attack, use an improvised weapon, or throw something, your Strength Modifier is added to the damage and Attack Rolls.
+// // Tavern Brawler
+// data "DisplayName" "hcf652a63g4177g4d3fg9233g7258998f8d75;2"
+// // When you make an unarmed attack, use an improvised weapon, or throw something, your Strength &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; is added to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt; an additional time.
+// data "Description" "he0a1651bgd70eg4847g8a5eg9b219d1751a1;1"
+// // When you make an unarmed attack, use an improvised weapon, or throw something, your Strength &lt;LSTag Tooltip="AbilityModifier"&gt;Modifier&lt;/LSTag&gt; is added to the damage and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt;.
 data "Description" "h2ed58cefgde7fg4da4ga6c6g7a661417727f;1"
 data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_TavernBrawler"
+// data "Properties" "Highlighted"
+// data "Boosts" " IF(IsMeleeUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(StrengthModifier);IF(IsRangedUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(HasStatus('SG_Polymorph_BeastShape',context.Source) and not (Tagged('MYRMIDON_AIR',context.Source) or Tagged('MYRMIDON_FIRE',context.Source) or Tagged('MYRMIDON_WATER',context.Source))):DamageBonus(StrengthModifier)"
+// data "Boosts" " IF(IsMeleeUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsMeleeUnarmedAttack()):CharacterUnarmedDamage(StrengthModifier);IF(IsRangedUnarmedAttack()):RollBonus(Attack, StrengthModifier);IF(IsRangedUnarmedAttack()):DamageBonus(StrengthModifier)"
+// data "StatsFunctorContext" "OnAttack"
+// data "StatsFunctorContext" ""
+// data "Conditions" "(IsRangedUnarmedAttack() or SpellId('Throw_ImprovisedWeapon') or SpellId('Throw_ImprovisedWeaponBerserker')) and HasDamageEffectFlag(DamageFlags.Hit)"
+// data "Conditions" ""
+// data "StatsFunctors" "DealDamage(StrengthModifier);"
+// data "StatsFunctors" ""
 
 new entry "TavernBrawler_Strength"
 type "PassiveData"
-// Tavern Brawler: Strength
+// // Tavern Brawler: Strength
 data "DisplayName" "h35415ceegde76g4855gada0g2cc72fa2971c;1"
-// Your Strength is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "hf51dd462gb417g4b3bg9abegb841dfb988a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -248,32 +223,32 @@ data "Boosts" "Ability(Strength, 1)"
 
 new entry "TavernBrawler_Constitution"
 type "PassiveData"
-// Tavern Brawler: Constitution
+// // Tavern Brawler: Constitution
 data "DisplayName" "hefbbed5ega098g4baaga190g0697d83b64e3;1"
-// Your Constitution is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by [1].
 data "Description" "hb170185dgfe7ag40ecg8422g0b7f140eef9a;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
 data "Properties" "IsHidden"
 data "Boosts" "Ability(Constitution, 1)"
 
-// ==================================== Resilient ====================================
+// ==================================== Weapon Master ====================================
 
-//new entry "WeaponMaster"
-//type "PassiveData"
-// Weapon Master
-//data "DisplayName" "ha4d4a2b6gb639g45d1gbf12g8bfd4b5be053;1"
-// You have gained Proficiency with four weapons of your choice.
-//data "Description" "hf3bf18d8gcbe2g43bbg86e4g20c4034e9c83;1"
-//data "Icon" "PassiveFeature_WeaponMaster"
-//data "Properties" "Highlighted"
+// new entry "WeaponMaster"
+// type "PassiveData"
+// // Weapon Master
+// data "DisplayName" "ha4d4a2b6gb639g45d1gbf12g8bfd4b5be053;1"
+// // You have gained &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; with four weapons of your choice.
+// data "Description" "hf3bf18d8gcbe2g43bbg86e4g20c4034e9c83;1"
+// data "Icon" "PassiveFeature_WeaponMaster"
+// data "Properties" "Highlighted"
 
 new entry "WeaponMaster_Strength"
 type "PassiveData"
 using "WeaponMaster"
-// Weapon Master: Strength
+// // Weapon Master: Strength
 data "DisplayName" "h2e9fed08gaa1cg4030g8e52g8277df34d453;1"
-// Your Strength is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1].
 data "Description" "hf51dd462gb417g4b3bg9abegb841dfb988a7;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -283,9 +258,9 @@ data "Boosts" "Ability(Strength, 1)"
 new entry "WeaponMaster_Dexterity"
 type "PassiveData"
 using "WeaponMaster"
-// Weapon Master: Dexterity
+// // Weapon Master: Dexterity
 data "DisplayName" "h64639bf3g722ag4506g90dag74682043bdb2;1"
-// Your Dexterity is increased by [1].
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1].
 data "Description" "h1c4db49egc213g4be2g843dga5c4a9b3389c;1"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
@@ -294,98 +269,80 @@ data "Boosts" "Ability(Dexterity, 1)"
 
 // ==================================== Resilient ====================================
 
-//new entry "Resilient_Strength"
-//type "PassiveData"
-// Resilient: Strength
-//data "DisplayName" "h95f4f93bg4faag4e49ga731g11a45c7c0e37;1"
-// Increase your Strength by [1] and gain Proficiency in Strength Saving Throws.
-//data "Description" "h3044f5c4g001ag4c02g9d49g7155c08287c7;2"
-//data "DescriptionParams" "1"
-//data "Icon" "PassiveFeature_Resilient"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Strength,1,20);ProficiencyBonus(SavingThrow,Strength)"
-
 new entry "Resilient_Strength"
-using "Resilient_Strength"
 type "PassiveData"
+using "Resilient_Strength"
+// // Resilient: Strength
+// data "DisplayName" "h95f4f93bg4faag4e49ga731g11a45c7c0e37;1"
+// // Increase your &lt;LSTag Tooltip="Strength"&gt;Strength&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Strength &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h3044f5c4g001ag4c02g9d49g7155c08287c7;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Strength,1,20);ProficiencyBonus(SavingThrow,Strength)"
 data "Boosts" "Ability(Strength,1);ProficiencyBonus(SavingThrow,Strength)"
-
-//new entry "Resilient_Dexterity"
-//type "PassiveData"
-// Resilient: Dexterity
-//data "DisplayName" "haea55019g07bfg4881g8512geddd2045684c;1"
-// Increase your Dexterity by [1] and gain Proficiency in Dexterity Saving Throws.
-//data "Description" "h0611a318g41cdg4356ga7bcgf148a0af56bc;2"
-//data "DescriptionParams" "1"
-//data "Icon" "PassiveFeature_Resilient"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Dexterity,1,20);ProficiencyBonus(SavingThrow,Dexterity)"
 
 new entry "Resilient_Dexterity"
 type "PassiveData"
 using "Resilient_Dexterity"
+// // Resilient: Dexterity
+// data "DisplayName" "haea55019g07bfg4881g8512geddd2045684c;1"
+// // Increase your &lt;LSTag Tooltip="Dexterity"&gt;Dexterity&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Dexterity &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h0611a318g41cdg4356ga7bcgf148a0af56bc;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Dexterity,1,20);ProficiencyBonus(SavingThrow,Dexterity)"
 data "Boosts" "Ability(Dexterity,1);ProficiencyBonus(SavingThrow,Dexterity)"
-
-//new entry "Resilient_Constitution"
-//type "PassiveData"
-// Resilient: Constitution
-//data "DisplayName" "hf6c75e81g7f4cg4145ga8ebg5afead46df15;1"
-// Increase your Constitution by [1] and gain Proficiency in Constitution Saving Throws.
-//data "Description" "h2cf494f7gb77ag4101g824cg1884ce1b92b6;2"
-//data "DescriptionParams" "1"
-//data "Icon" "PassiveFeature_Resilient"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Constitution,1,20);ProficiencyBonus(SavingThrow,Constitution)"
 
 new entry "Resilient_Constitution"
 type "PassiveData"
 using "Resilient_Constitution"
+// // Resilient: Constitution
+// data "DisplayName" "hf6c75e81g7f4cg4145ga8ebg5afead46df15;1"
+// // Increase your &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Constitution &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h2cf494f7gb77ag4101g824cg1884ce1b92b6;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Constitution,1,20);ProficiencyBonus(SavingThrow,Constitution)"
 data "Boosts" "Ability(Constitution,1);ProficiencyBonus(SavingThrow,Constitution)"
-
-//new entry "Resilient_Wisdom"
-//type "PassiveData"
-// Resilient: Wisdom
-//data "DisplayName" "h66dd16a0g4ee7g45e1gbfaeg9d965989234a;1"
-// Increase your Wisdom by [1] and gain Proficiency in Wisdom Saving Throws.
-//data "Description" "hcc780621gd48bg4d16g9cc0gc981c4499698;2"
-//data "DescriptionParams" "1"
-//data "Icon" "PassiveFeature_Resilient"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Wisdom,1,20);ProficiencyBonus(SavingThrow,Wisdom)"
 
 new entry "Resilient_Wisdom"
 type "PassiveData"
 using "Resilient_Wisdom"
+// // Resilient: Wisdom
+// data "DisplayName" "h66dd16a0g4ee7g45e1gbfaeg9d965989234a;1"
+// // Increase your &lt;LSTag Tooltip="Wisdom"&gt;Wisdom&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Wisdom &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "hcc780621gd48bg4d16g9cc0gc981c4499698;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Wisdom,1,20);ProficiencyBonus(SavingThrow,Wisdom)"
 data "Boosts" "Ability(Wisdom,1);ProficiencyBonus(SavingThrow,Wisdom)"
-
-//new entry "Resilient_Intelligence"
-//type "PassiveData"
-// Resilient: Intelligence
-//data "DisplayName" "hf5f28ce7g85dfg40b0g9078gbed930c92a6a;1"
-// Increase your Intelligence by [1] and gain Proficiency in Intelligence Saving Throws.
-//data "Description" "h05da96c6g04a7g4e40g9adag7bb9bd67f91b;2"
-//data "DescriptionParams" "1"
-//data "Icon" "PassiveFeature_Resilient"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Intelligence,1,20);ProficiencyBonus(SavingThrow,Intelligence)"
 
 new entry "Resilient_Intelligence"
 type "PassiveData"
 using "Resilient_Intelligence"
+// // Resilient: Intelligence
+// data "DisplayName" "hf5f28ce7g85dfg40b0g9078gbed930c92a6a;1"
+// // Increase your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Intelligence &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h05da96c6g04a7g4e40g9adag7bb9bd67f91b;2"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Intelligence,1,20);ProficiencyBonus(SavingThrow,Intelligence)"
 data "Boosts" "Ability(Intelligence,1);ProficiencyBonus(SavingThrow,Intelligence)"
-
-//new entry "Resilient_Charisma"
-//type "PassiveData"
-// Resilient: Charisma
-//data "DisplayName" "h0d31ee79g7041g4b20g8e33g8ac34f362229;2"
-// Increase your Charisma by [1] and gain Proficiency in Charisma Saving Throws.
-//data "Description" "h9fda9110g06ccg4c82ga716g35adc054a77a;3"
-//data "DescriptionParams" "1"
-//data "Icon" "PassiveFeature_Resilient"
-//data "Properties" "Highlighted"
-//data "Boosts" "Ability(Charisma,1,20);ProficiencyBonus(SavingThrow,Charisma)"
 
 new entry "Resilient_Charisma"
 type "PassiveData"
 using "Resilient_Charisma"
+// // Resilient: Charisma
+// data "DisplayName" "h0d31ee79g7041g4b20g8e33g8ac34f362229;2"
+// // Increase your &lt;LSTag Tooltip="Charisma"&gt;Charisma&lt;/LSTag&gt; by [1] and gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in Charisma &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt;.
+// data "Description" "h9fda9110g06ccg4c82ga716g35adc054a77a;3"
+// data "DescriptionParams" "1"
+// data "Icon" "PassiveFeature_Resilient"
+// data "Properties" "Highlighted"
+// data "Boosts" "Ability(Charisma,1,20);ProficiencyBonus(SavingThrow,Charisma)"
 data "Boosts" "Ability(Charisma,1);ProficiencyBonus(SavingThrow,Charisma)"

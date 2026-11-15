@@ -1,39 +1,76 @@
 // ==================================== Deadly Alacrity ====================================
-// Loca polishing
+// Changes: Loca polishing.
 
 new entry "SYR_Feat_DeadlyAlacrity_Passive"
 type "PassiveData"
 using "SYR_Feat_DeadlyAlacrity_Passive"
-// The number you need to roll for a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; is reduced by 1. When you hit a target with an attack, you regain [1] of &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;. If you &lt;LSTag Tooltip="CriticalHit"&gt;Critically Hit&lt;/LSTag&gt; or strike a killing blow, you regain [2] instead.
+// // Deadly Alacrity
+// data "DisplayName" "h1650ad3fg8d72g41fdg8874g560655fcd691;1"
+// // The number you need to roll for a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; is reduced by 1. When you hit a target with an &lt;LSTag Tooltip="AttackRoll"&gt;Attack&lt;/LSTag&gt; you regain [1] of &lt;LSTag Tooltip="MovementSpeed"&gt;Movement&lt;/LSTag&gt;, if you &lt;LSTag Tooltip="CriticalHit"&gt;Critically Hit&lt;/LSTag&gt; or strike a killing blow regain [2] instead.
+// data "Description" "h6a9068a8g4132g4a5eg8fa7g4777d44a4ee7;1"
+// // The number you need to roll for a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; is reduced by 1. When you hit a target with an attack, you regain [1] of &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;. If you &lt;LSTag Tooltip="CriticalHit"&gt;Critically Hit&lt;/LSTag&gt; or strike a killing blow, you regain [2] instead.
 data "Description" "h1c2fcf2ag6488g45a2gb24cg40887145c07e;1"
+// data "DescriptionParams" "Distance(1);Distance(3)"
+// data "Icon" "PassiveFeature_GrimHarvest"
+// data "Properties" "Highlighted;OncePerAttack"
+// data "Boosts" "ReduceCriticalAttackThreshold(1)"
+// data "StatsFunctorContext" "OnDamage"
+// data "StatsFunctors" "IF(IsCritical() or IsKillingBlow()):RestoreResource(SELF,Movement,3,0);IF(IsHit() and not IsCritical() and not IsKillingBlow()):RestoreResource(SELF,Movement,1,0)"
 
 // ==================================== Light Armour Master ====================================
-// Loca polishing
+// Changes: Loca polishing.
 
 new entry "SYR_Feat_LightArmorMaster_Passive"
 type "PassiveData"
 using "SYR_Feat_LightArmorMaster_Passive"
-// Light Armour Master
+// // Light Armor Master
+// data "DisplayName" "hf78ad6fbg4675g445bg99e0gc531c89caaef;1"
+// // Light Armour Master
 data "DisplayName" "h1bb7f446g3ef8g40d4g9066g0595abb81be8;1"
-// When wearing Light Armour, your &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt; and &lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;Jump&lt;/LSTag&gt; distance increase by [1], and &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reactions&lt;/LSTag&gt; against you have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.
+// // When wearing Light Armor, gain +[1] &lt;LSTag Tooltip="MovementSpeed"&gt;Movement Speed&lt;/LSTag&gt;, +[2] &lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;Jump Distance&lt;/LSTag&gt; and &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reactions&lt;/LSTag&gt; against you have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.
+// data "Description" "hdd39a45fgdbe9g47adg9dfeg8137169d9a87;1"
+// // When wearing Light Armour, your &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt; and &lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;Jump&lt;/LSTag&gt; distance increase by [1], and &lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;reactions&lt;/LSTag&gt; against you have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt;.
 data "Description" "h8d336c25g1e49g4016g87a0g18004b58bd2f;1"
+// data "DescriptionParams" "Distance(3);Distance(3)"
+// data "Icon" "SYR_Passive_LightArmorMaster"
+// data "Properties" "Highlighted"
+// data "BoostContext" "OnEquip;OnCreate"
+// data "Boosts" "IF(not SYR_HasMediumOrHeavyArmor(context.Source)):ActionResource(Movement,3,0);IF(not SYR_HasMediumOrHeavyArmor(context.Source)):JumpMaxDistanceBonus(3.0);IF(not SYR_HasMediumOrHeavyArmor(context.Source) and IsReactionAttack(context.Source)):Disadvantage(AttackRoll)"
 
 // ==================================== Thief's Apprentice ====================================
-// Loca polishing
+// Changes: Loca polishing.
 
 new entry "SYR_Feat_ThiefsApprentice_Passive"
 type "PassiveData"
 using "SYR_Feat_ThiefsApprentice_Passive"
-// Grants &lt;LSTag Type="Spell" Tooltip="Shout_Hide_BonusAction"&gt;Cunning Action: Hide&lt;/LSTag&gt;. When attacking from &lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;Hiding&lt;/LSTag&gt; or &lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;Invisibility&lt;/LSTag&gt;, or after scoring a killing blow, you gain an additional &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; on your next turn.&lt;br&gt;&lt;br&gt;This does not function if you already have an additional &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; from another source.
+// // Thief's Apprentice
+// data "DisplayName" "hb5c18429gec17g419cg9aa4gf458f6461fd9;1"
+// // Grants &lt;LSTag Type="Spell" Tooltip="Shout_Hide_BonusAction"&gt;Cunning Action: Hide&lt;/LSTag&gt;. When attacking from &lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;Hiding&lt;/LSTag&gt; or &lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;Invisibility&lt;/LSTag&gt; or after scoring a killing blow you gain an additional &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; on your next turn.&lt;br&gt;&lt;br&gt;This does not function if you already have an additional &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; from another source.
+// data "Description" "h2e1e51fagd4f9g4e3ag9f47g8117b2a63612;1"
+// // Grants &lt;LSTag Type="Spell" Tooltip="Shout_Hide_BonusAction"&gt;Cunning Action: Hide&lt;/LSTag&gt;. When attacking from &lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;Hiding&lt;/LSTag&gt; or &lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;Invisibility&lt;/LSTag&gt;, or after scoring a killing blow, you gain an additional &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; on your next turn.&lt;br&gt;&lt;br&gt;This does not function if you already have an additional &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt; from another source.
 data "Description" "h5b96e7b7gaba7g4d5egaf0eg63541e600bfc;1"
+// data "Icon" "PassiveFeature_FastHands"
+// data "Properties" "Highlighted;OncePerAttack"
+// data "StatsFunctorContext" "OnAttack;OnDamage"
+// data "Conditions" "(IsKillingBlow() or IsSneakingOrInvisible()) and not Ally() and not Self() and not HasPassive('FastHands',context.Source) and not HasAnyStatus({'SYR_THIEFS_APPRENTICE_PROTOSTATUS','MAG_BONUS_ACTION','WHOLENESS_OF_BODY'},{},{},context.Source)"
+// data "StatsFunctors" "ApplyStatus(SELF,SYR_THIEFS_APPRENTICE_PROTOSTATUS,100,1)"
 
 // ==================================== War Magic ====================================
-// Remove arbitrary exclusion of Booming Blade, as it's not as OP with the feat when using RAW (and editing loca so even if it still works with non-vanilla versions of the cantrip, the tooltip isn't misleading)
+// Changes: Remove arbitrary exclusion of Booming Blade, as it's not as OP with the feat when using RAW.
+// Changes: Loca polishing and editing so even if it still works with non-vanilla versions of the cantrip, the tooltip isn't misleading.
 
 new entry "SYR_Feat_WarMagic_AltSpell_Passive"
 type "PassiveData"
 using "SYR_Feat_WarMagic_AltSpell_Passive"
-// 	After casting a spell or cantrip, you can make a basic attack as a &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt;. This attack deals half damage.&lt;br&gt;&lt;br&gt;Starting at level 5, you can make any attack as an extra attack and it deals full damage.
+// // War Magic
+// data "DisplayName" "hf7afd1a7g16cag43dbg82aagb2eea0dbff66;1"
+// // After casting a spell or cantrip you can make a basic attack as a &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt;. This attack deals half damage.&lt;br&gt;&lt;br&gt;Starting at level 5 you can make any attack as extra attack and it deals full damage.&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;War Magic does not activate from Booming Blade.
+// data "Description" "ha1426ab2g0a65g4abcg9495g596d4527780f;1"
+// // After casting a spell or cantrip, you can make a basic attack as a &lt;LSTag Type="Image" Info="TutorialBonusActionFilter"/&gt; &lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;bonus action&lt;/LSTag&gt;. This attack deals half damage.&lt;br&gt;&lt;br&gt;Starting at level 5, you can make any attack as an extra attack and it deals full damage.
 data "Description" "h4c622747gd6a5g4c71gb15egbc6c13d6ed5b;1"
+// data "Icon" "PassiveFeature_WarMagic"
+// data "Properties" "Highlighted"
+// data "StatsFunctorContext" "OnCast"
 // data "Conditions" "HasSpellFlag(SpellFlags.Spell) and not SpellId('Target_BoomingBlade_ClassSpell') and HasUseCosts('ActionPoint', true) and HasActionResource('BonusActionPoint', 1, 0, false, false, context.Source)"
 data "Conditions" "HasSpellFlag(SpellFlags.Spell) and HasUseCosts('ActionPoint', true) and HasActionResource('BonusActionPoint', 1, 0, false, false, context.Source)"
+// data "StatsFunctors" "IF(not CharacterLevelGreaterThan(4,context.Source)):ApplyStatus(SYR_FEAT_WARMAGIC_BASIC_STATUS,100,1);IF(CharacterLevelGreaterThan(4,context.Source)):ApplyStatus(SYR_FEAT_WARMAGIC_ADVANCED_STATUS,100,1)"
