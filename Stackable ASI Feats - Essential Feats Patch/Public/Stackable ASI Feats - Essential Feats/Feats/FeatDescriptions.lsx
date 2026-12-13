@@ -4,6 +4,7 @@
     <region id="FeatDescriptions">
         <node id="root">
             <children>
+                <!--Added Feats-->
                 <node id="FeatDescription">
                     <!-- Alchemist -->
                     <attribute id="DisplayName" type="TranslatedString" handle="h1361c66dg0345g400bgb14bge5da72854ea5" version="1"/>
@@ -20,7 +21,7 @@
                     <attribute id="DisplayName" type="TranslatedString" handle="h1650ad3fg8d72g41fdg8874g560655fcd691" version="1"/>
                     <!-- Increase an ability other than &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by 1. The number you need to roll for a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; is reduced by 1. When you hit a target with an &lt;LSTag Tooltip="AttackRoll"&gt;Attack&lt;/LSTag&gt; you regain 1m/3ft of &lt;LSTag Tooltip="MovementSpeed"&gt;Movement&lt;/LSTag&gt;, if you &lt;LSTag Tooltip="CriticalHit"&gt;Critically Hit&lt;/LSTag&gt; or strike a killing blow regain 3m/10ft instead. -->
                     <!-- <attribute id="Description" type="TranslatedString" handle="hdb5d3e9dgf9a3g453cg8b24g94aecc1d9f62" version="1"/> -->
-                    <!-- Increase an ability other than &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by 1. The number you need to roll for a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; is reduced by 1. When you hit a target with an attack, you regain 1m/3ft of &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;. If you &lt;LSTag Tooltip="CriticalHit"&gt;Critically Hit&lt;/LSTag&gt; or strike a killing blow, you regain 3m/10ft instead. -->
+                    <!-- Increase an &lt;LSTag Tooltip="Abilities"&gt;Ability&lt;/LSTag&gt; other than &lt;LSTag Tooltip="Constitution"&gt;Constitution&lt;/LSTag&gt; by 1. The number you need to roll for a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; is reduced by 1. When you hit a target with an &lt;LSTag Tooltip="AttackRoll"&gt;Attack&lt;/LSTag&gt;, you regain 1m/3ft of &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;. If you &lt;LSTag Tooltip="CriticalHit"&gt;Critically Hit&lt;/LSTag&gt; or strike a killing blow, you regain 3m/10ft instead. -->
                     <attribute id="Description" type="TranslatedString" handle="h548afa07gb72cg479fg82d6g715e83d3a5d8" version="1"/>
                     <attribute id="ExactMatch" type="FixedString" value="SYR_DeadlyAlacrity"/>
                     <attribute id="FeatId" type="guid" value="173e3489-1346-42d5-b5d9-a147443418a5"/>
