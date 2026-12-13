@@ -201,8 +201,8 @@ new entry "SYR_Feat_HeavenTouched_Intelligence"
 type "PassiveData"
 // // Heaven Touched: Intelligence
 data "DisplayName" "h982b3f9cg1b92g4fafgab94g7fc23b799260;1"
-// // Your Intelligence is increased by [1].
-data "Description" "h970ca539ge01dg408cgab44gfbb2f695be78;1"
+// // Your &lt;LSTag Tooltip="Intelligence"&gt;Intelligence&lt;/LSTag&gt; is increased by [1].
+data "Description" "hb431f98cg1474g4e7ega93ag31019d73575c"
 data "DescriptionParams" "1"
 data "Icon" "GenericIcon_Intent_Buff"
 data "Properties" "IsHidden"
@@ -278,7 +278,7 @@ data "Icon" "GenericIcon_Intent_Buff"
 data "Properties" "IsHidden"
 data "Boosts" "Ability(Strength, 1)"
 
-new entry "SYR_Feat_LightArmorMasted_Dexterity"
+new entry "SYR_Feat_LightArmorMaster_Dexterity"
 type "PassiveData"
 // // Light Armor Master: Dexterity
 data "DisplayName" "h9d8bfbf6gd0adg430bgae78g0e90d4fa6845;1"

@@ -20,14 +20,14 @@
 										<attribute id="UUID" type="guid" value="173e3489-1346-42d5-b5d9-a147443418a5"/>
 								</node>
 								<node id="Feat">
-                    <attribute id="CanBeTakenMultipleTimes" type="bool" value="true"/>
+										<attribute id="CanBeTakenMultipleTimes" type="bool" value="true"/>
 										<attribute id="Name" type="FixedString" value="SYR_EldritchAdept"/>
-										<!-- <attribute id="Selectors" type="LSString" value="SelectAbilities(6d64a5f2-c26a-4af9-8957-7370ff51f0de,1,1);SelectPassives(ae25190d-8513-40aa-9e7a-d2d57202b6a3,1,SYR_EldritchAdept)"/> -->
-										<attribute id="Selectors" type="LSString" value="SelectPassives(210b63b8-005c-448f-be4c-3021ea0b0ec1,1);SelectPassives(ae25190d-8513-40aa-9e7a-d2d57202b6a3,1,SYR_EldritchAdept)"/>
+										<!-- <attribute id="Selectors" type="LSString" value="SelectAbilities(6d64a5f2-c26a-4af9-8957-7370ff51f0de,1,1);SelectPassives(333fb1b0-9398-4ca8-953e-6c0f9a59bbed,1)"/> -->
+										<attribute id="Selectors" type="LSString" value="SelectPassives(210b63b8-005c-448f-be4c-3021ea0b0ec1,1);SelectPassives(333fb1b0-9398-4ca8-953e-6c0f9a59bbed,1)"/>
 										<attribute id="UUID" type="guid" value="8d0d3732-995d-43c3-ba07-dce6cc3e6223"/>
 								</node>
 								<node id="Feat">
-                    <attribute id="CanBeTakenMultipleTimes" type="bool" value="true"/>
+										<attribute id="CanBeTakenMultipleTimes" type="bool" value="true"/>
 										<attribute id="Name" type="FixedString" value="SYR_FightingInitiate"/>
 										<!-- <attribute id="Selectors" type="LSString" value="SelectAbilities(499230af-5946-4680-a7ee-4d76d421f2ef,1,1,LightlyArmoredASI);SelectPassives(da3203d8-750a-4de1-b8eb-1eccfccddf46,1,FightingStyle)"/> -->
 										<attribute id="Selectors" type="LSString" value="SelectPassives(29858201-5af2-4e8f-9da5-7510a58ec908,1);SelectPassives(da3203d8-750a-4de1-b8eb-1eccfccddf46,1,FightingStyle)"/>
@@ -62,7 +62,7 @@
 										<attribute id="UUID" type="guid" value="259e9f88-cb1d-478c-9229-d4fec0538725"/>
 								</node>
 								<node id="Feat">
-                    <attribute id="CanBeTakenMultipleTimes" type="bool" value="true"/>
+										<attribute id="CanBeTakenMultipleTimes" type="bool" value="true"/>
 										<attribute id="Name" type="FixedString" value="SYR_MetamagicAdept"/>
 										<attribute id="PassivesAdded" type="LSString" value="SYR_Feat_MetamagicAdept_Passive"/>
 										<!-- <attribute id="Selectors" type="LSString" value="SelectAbilities(6d64a5f2-c26a-4af9-8957-7370ff51f0de,1,1);SelectPassives(c3506532-36eb-4d18-823e-497a537a9619,2,SYR_MetamagicAdept)"/> -->
@@ -89,11 +89,11 @@
 										<attribute id="Selectors" type="LSString" value="SelectPassives(480aee33-e4ae-4bf0-baf5-95241af21a9c,1);SelectSkills(f974ebd6-3725-4b90-bb5c-2b647d41615d,1,SYR_SkilledSkills);SelectPassives(00474869-4f7b-44c3-adb0-44ccb8d515ca,1,SYR_SkillExpert)"/>
 										<attribute id="UUID" type="guid" value="bacbe48a-4119-44c5-b30d-2019d18b1534"/>
 								</node>
-								<!-- <node id="Feat">
+								<node id="Feat">
 										<attribute id="Name" type="FixedString" value="SYR_ThiefsApprentice"/>
 										<attribute id="PassivesAdded" type="LSString" value="SYR_Feat_ThiefsApprentice_Passive;SYR_Feat_ThiefsApprentice_Hide_Unlock"/>
 										<attribute id="UUID" type="guid" value="426fb3ee-0ba7-42a9-8a3d-7ccf8de7cd64"/>
-								</node> -->
+								</node>
 								<node id="Feat">
 										<attribute id="Name" type="FixedString" value="SYR_Telekinetic"/>
 										<attribute id="PassivesAdded" type="LSString" value="SYR_Feat_Telekinetic_Passive;SYR_Feat_Telekinetic_Dummy"/>
@@ -101,11 +101,11 @@
 										<attribute id="Selectors" type="LSString" value="SelectPassives(25a50b84-07fb-4ecf-bf6e-2ec323e1fbcb,1)"/>
 										<attribute id="UUID" type="guid" value="4346b432-ed03-4f51-b09b-b91946f3e6f7"/>
 								</node>
-								<!-- <node id="Feat">
+								<node id="Feat">
 										<attribute id="Name" type="FixedString" value="SYR_WarMagic"/>
 										<attribute id="PassivesAdded" type="LSString" value="SYR_Feat_WarMagic_AltSpell_Passive"/>
 										<attribute id="UUID" type="guid" value="86a3cd8b-4ef0-4f9e-b6d2-b03f14209062"/>
-								</node> -->
+								</node>
 						</children>
 				</node>
 		</region>
